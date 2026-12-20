@@ -1,0 +1,22 @@
+MH_01_easy:
+  start: 40.0
+MH_02_easy:
+  start: 35.0
+MH_03_medium:
+  start: 10.0
+MH_04_difficult:
+  start: 17.0
+MH_05_difficult:
+  start: 18.0
+V1_01_easy:
+  start: 0.0
+V1_02_medium:
+  start: 0.0
+V1_03_difficult:
+  start: 0.0
+V2_01_easy:
+  start: 0.0
+V2_02_medium:
+  start: 0.0
+V2_03_difficult:
+  start: 0.0

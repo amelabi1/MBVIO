@@ -1,0 +1,30 @@
+%YAML:1.0
+---
+
+feature_spacing: 25
+fast_threshold: 10
+feature_detector: "fast"
+shi_tomasi_quality: 0.01
+low_feature_shi_tomasi_quality: 0.005
+pixel_distance_threshold: 20.0
+win_size: 21
+klt_pyramid_levels: 2
+max_iteration: 30
+track_precision: 0.01
+temporal_fb_threshold: 0.3
+
+use_low_feature_mode: 1
+low_feature_enter_active_count: 8
+low_feature_target_active_count: 25
+low_feature_target_total_features: 120
+
+Observer:
+   pixelNoiseStd: 0.3
+   measurementCovarianceFloor: 1.0e-10
+   initialCovarianceVelocity: 1.0e-5
+   initialCovarianceEta: 1.0e-6
+   attitudeGain: 1.0
+   processNoiseFloorVelocity: 1.0e-5
+   processNoiseFloorEta: 1.0e-5
+   gyroNoiseDensity: 1.6968e-4
+   accelNoiseDensity: 2.0e-3

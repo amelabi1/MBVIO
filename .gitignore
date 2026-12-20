@@ -1,0 +1,10 @@
+build/
+build_*/
+bin/
+results/
+logs/
+*.csv
+*.log
+startup_metadata.txt
+__pycache__/
+
